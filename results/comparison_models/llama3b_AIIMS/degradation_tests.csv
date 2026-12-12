@@ -1,0 +1,4 @@
+contrast,estimate,ci,p_two_sided
+drop(HAM-A) - drop(HAM-D),0.29,-0.659 to 1.147,0.555
+drop(HAM-A) - drop(MADRS),0.46,-0.670 to 1.272,0.383
+drop(HAM-D) - drop(MADRS),0.17,-0.767 to 0.975,0.801

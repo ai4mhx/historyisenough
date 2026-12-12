@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.venv/
+logs/
+# transcripts, prepared inputs and per-transcript model outputs never go in the repository
+data/
+*_preds.csv
+*_eval.csv
+*_raw.jsonl
+*.xlsx
+study_item_scores.csv

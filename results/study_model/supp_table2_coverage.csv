@@ -1,0 +1,15 @@
+group,n
+Transcripts scored by the model,50
+Transcripts with no clinician rating (excluded),3
+"Analysed: any clinician rating (HAM-D, HAM-A or MADRS)",47
+HAM-D: any item rated,26
+HAM-D: all items rated (scale-level analysis),26
+HAM-A: any item rated,26
+HAM-A: all items rated (scale-level analysis),26
+MADRS: any item rated,26
+MADRS: all items rated (scale-level analysis),26
+HAM-D and MADRS: all items rated,26
+HAM-D and HAM-A: all items rated,5
+MADRS and HAM-A: all items rated,5
+"HAM-D, HAM-A and MADRS: all items rated",5
+PHQ-9: all items rated,1

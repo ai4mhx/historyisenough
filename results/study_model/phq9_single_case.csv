@@ -1,0 +1,4 @@
+condition,n_transcripts,clinician_total,model_total,items_exact,items,item9_clinician,item9_model
+full,1,6,11,4,9,0,0
+masked,1,6,10,5,9,0,0
+partial,1,6,4,6,9,0,0

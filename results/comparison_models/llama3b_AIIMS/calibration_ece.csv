@@ -1,0 +1,13 @@
+condition,instrument,ece,bins
+full,pooled,0.389 (0.321–0.455),10
+full,HAM-A,0.433,10
+full,HAM-D,0.38,10
+full,MADRS,0.389,10
+masked,pooled,0.393 (0.343–0.445),10
+masked,HAM-A,0.413,10
+masked,HAM-D,0.401,10
+masked,MADRS,0.361,10
+partial,pooled,0.461 (0.409–0.525),10
+partial,HAM-A,0.431,10
+partial,HAM-D,0.526,10
+partial,MADRS,0.403,10

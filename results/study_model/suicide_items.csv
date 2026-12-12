@@ -1,0 +1,3 @@
+instrument,item,n,clinician_positive,model_zero_when_clinician_positive,clinician_zero,model_positive_when_clinician_zero,under_scored,exact,over_scored
+HAM-D,3,26,12,2,14,2,4,17,5
+MADRS,10,26,15,4,11,1,7,16,3
